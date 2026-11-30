@@ -66,5 +66,10 @@ npm run build
 ## Key Safeguards & Honest Disclosures
 - **No Fabricated Data**: Headlines, charts, event clusters, and 3D Earth country markers render exclusively from stored backend records. Empty databases display honest empty states.
 - **Geographic Integrity**: Articles without country-level coordinates (e.g., `INTL` GDELT items) do not receive invented markers on the 3D Earth.
-- **Backend-Only AI Key**: `GEMINI_API_KEY` stays strictly in `backend/.env` and is never exposed to Vite or browser code. All non-AI features work without a Gemini key.
 - **Mobile & Reduced-Motion Optimization**: Lenis disables on coarse-pointer touch screens (preserving native iOS Safari scrolling), GSAP respects `prefers-reduced-motion`, and the 3D Earth provides a one-tap lightweight 2D geographic index fallback.
+## Screenshots
+<img width="2048" height="1148" alt="worldwire_page_1" src="https://github.com/user-attachments/assets/b047fa61-74d1-4bd4-b5a7-548adc39eb5f" />
+<img width="2048" height="1148" alt="worldwire_page_2" src="https://github.com/user-attachments/assets/4308ab37-6181-41e9-9ca8-7c3b39f608ed" />
+<img width="2048" height="1148" alt="worldwire_page_3" src="https://github.com/user-attachments/assets/4fc0a0d0-1b26-4a6c-a522-f87798d60abc" />
+<img width="2048" height="1148" alt="worldwire_page_4" src="https://github.com/user-attachments/assets/b33abcee-1807-4879-b6a2-d1cf9ce155c3" />
+
