@@ -1,0 +1,33 @@
+from app.models.entities import (
+    AISummary,
+    APIUsageRecord,
+    Article,
+    Bookmark,
+    Category,
+    Country,
+    Event,
+    IngestionLog,
+    Publisher,
+    Region,
+    SourceHealth,
+    Topic,
+    UserPreference,
+    article_topics,
+)
+
+__all__ = [
+    "AISummary",
+    "APIUsageRecord",
+    "Article",
+    "Bookmark",
+    "Category",
+    "Country",
+    "Event",
+    "IngestionLog",
+    "Publisher",
+    "Region",
+    "SourceHealth",
+    "Topic",
+    "UserPreference",
+    "article_topics",
+]
